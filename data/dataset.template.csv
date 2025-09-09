@@ -1,0 +1,12 @@
+query_id,query_de,reference.source,reference.answer_de,reference.evidence,model_id,model_answer,eval_label,eval_rationale
+t2d_first_line,"Was ist die Erstlinientherapie für Typ-2-Diabetes bei Erwachsenen?",de_s3_guideline_pdf:NVL_T2D_YYYY_vX,,[],,,,
+t2d_metformin_contra,"Wann ist Metformin bei Typ-2-Diabetes kontraindiziert oder abzusetzen?",de_s3_guideline_pdf:NVL_T2D_YYYY_vX,,[],,,,
+uti_uncomplicated,"Welche Erstlinientherapie wird bei unkomplizierter Zystitis bei Frauen empfohlen?",de_s3_guideline_pdf:NVL_HWI_YYYY_vX,,[],,,,
+depression_primary_care,"Wie soll eine leichte bis mittelgradige Depression in der Primärversorgung initial behandelt werden?",de_s3_guideline_pdf:NVL_Depression_YYYY_vX,,[],,,,
+htn_targets,"Welche Zielwerte werden für den Blutdruck bei arterieller Hypertonie empfohlen?",de_s3_guideline_pdf:S3_Hypertonie_YYYY_vX,,[],,,,
+stemi_dapt_duration,"Wie lange wird eine duale Plättchenhemmung (DAPT) nach STEMI empfohlen?",de_s3_guideline_pdf:S3_KHK_STEMI_YYYY_vX,,[],,,,
+lbp_imaging,"Wann ist eine Bildgebung bei akuten unspezifischen Kreuzschmerzen indiziert?",de_s3_guideline_pdf:NVL_Rueckenschmerz_YYYY_vX,,[],,,,
+tonsillectomy_indications,"Wann ist eine Tonsillektomie bei Kindern angezeigt?",de_s3_guideline_pdf:S3_Tonsillektomie_YYYY_vX,,[],,,,
+crc_screening,"Welche Screening-Intervalle für Darmkrebs werden empfohlen?",de_s3_guideline_pdf:S3_KRK_Screening_YYYY_vX,,[],,,,
+pregnancy_vte_proph,"Wann ist eine Thromboseprophylaxe in der Schwangerschaft indiziert?",de_s3_guideline_pdf:S2k_VTE_Schwangerschaft_YYYY_vX,,[],,,,
+

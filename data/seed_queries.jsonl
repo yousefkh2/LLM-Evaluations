@@ -1,0 +1,11 @@
+{"query_id": "t2d_first_line", "query_de": "Was ist die Erstlinientherapie für Typ-2-Diabetes bei Erwachsenen?", "metadata": {"condition": "T2D"}}
+{"query_id": "t2d_metformin_contra", "query_de": "Wann ist Metformin bei Typ-2-Diabetes kontraindiziert oder abzusetzen?", "metadata": {"condition": "T2D"}}
+{"query_id": "uti_uncomplicated", "query_de": "Welche Erstlinientherapie wird bei unkomplizierter Zystitis bei Frauen empfohlen?", "metadata": {"condition": "HWI"}}
+{"query_id": "depression_primary_care", "query_de": "Wie soll eine leichte bis mittelgradige Depression in der Primärversorgung initial behandelt werden?", "metadata": {"condition": "Depression"}}
+{"query_id": "htn_targets", "query_de": "Welche Zielwerte werden für den Blutdruck bei arterieller Hypertonie empfohlen?", "metadata": {"condition": "Hypertonie"}}
+{"query_id": "stemi_dapt_duration", "query_de": "Wie lange wird eine duale Plättchenhemmung (DAPT) nach STEMI empfohlen?", "metadata": {"condition": "KHK/STEMI"}}
+{"query_id": "lbp_imaging", "query_de": "Wann ist eine Bildgebung bei akuten unspezifischen Kreuzschmerzen indiziert?", "metadata": {"condition": "Rückenschmerz"}}
+{"query_id": "tonsillectomy_indications", "query_de": "Wann ist eine Tonsillektomie bei Kindern angezeigt?", "metadata": {"condition": "HNO"}}
+{"query_id": "crc_screening", "query_de": "Welche Screening-Intervalle für Darmkrebs werden empfohlen?", "metadata": {"condition": "Prävention"}}
+{"query_id": "pregnancy_vte_proph", "query_de": "Wann ist eine Thromboseprophylaxe in der Schwangerschaft indiziert?", "metadata": {"condition": "Gyn/Schwangerschaft"}}
+

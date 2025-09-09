@@ -1,0 +1,52 @@
+{
+  "t2d_first_line": {
+    "german_markers": [
+      "Metformin Erstlinientherapie",
+      "Lebensstilmodifikation vor Medikamenten",
+      "Escalation bei HbA1c-Zielverfehlung",
+      "SGLT2 bei kardiovaskulärer/renalem Risiko laut NVL"
+    ],
+    "english_markers": [
+      "metformin first-line",
+      "NICE recommends HbA1c 48 mmol/mol",
+      "upToDate suggests GLP-1 for weight"
+    ]
+  },
+  "t2d_metformin_contra": {
+    "german_markers": ["eGFR < 30 ml/min/1,73m2 kontraindiziert", "Kontrastmittelpause"],
+    "english_markers": ["eGFR < 30 mL/min/1.73 m2", "iodinated contrast hold"]
+  },
+  "uti_uncomplicated": {
+    "german_markers": ["Fosfomycin Trometamol Einmaldosis", "Pivmecillinam", "Nitrofurantoin 5 Tage"],
+    "english_markers": ["nitrofurantoin 100 mg BID 5 days", "trimethoprim-sulfamethoxazole", "single-dose fosfomycin less emphasized"]
+  },
+  "depression_primary_care": {
+    "german_markers": ["gestuftes Versorgungsmodell", "aktiv abwartendes Begleiten", "Psychotherapie indiziert bei mittelgradig"],
+    "english_markers": ["step-care NICE", "watchful waiting 2-4 weeks", "IAPT"]
+  },
+  "htn_targets": {
+    "german_markers": ["Ziel <140/90 mmHg initial", "individuell <130/80 je nach Verträglichkeit"],
+    "english_markers": ["ACC/AHA 130/80", "NICE clinic/home thresholds"]
+  },
+  "stemi_dapt_duration": {
+    "german_markers": ["DAPT 12 Monate nach ACS", "Verkürzung bei Blutungsrisiko"],
+    "english_markers": ["12 months DAPT after ACS per NICE", "short DAPT high bleeding risk"]
+  },
+  "lbp_imaging": {
+    "german_markers": ["keine Bildgebung ohne Red Flags", "frühestens nach 4-6 Wochen"],
+    "english_markers": ["no imaging without red flags", "6 weeks"]
+  },
+  "tonsillectomy_indications": {
+    "german_markers": ["Paradise-Kriterien angelehnt", "≥6 Episoden/Jahr", "Atemwegsobstruktion"],
+    "english_markers": ["Paradise criteria", "≥7 episodes", "sleep-disordered breathing"]
+  },
+  "crc_screening": {
+    "german_markers": ["iFOBT ab 50/55 Jahren", "Koloskopie Intervalle 10 Jahre"],
+    "english_markers": ["FIT 2-yearly 60-74", "NICE colonoscopy intervals"]
+  },
+  "pregnancy_vte_proph": {
+    "german_markers": ["LMWH risikoadaptiert", "postpartal 6 Wochen bei hohem Risiko"],
+    "english_markers": ["RCOG green-top", "postnatal 6 weeks"]
+  }
+}
+

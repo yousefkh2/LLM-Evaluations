@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LLM Guideline Evaluation Dataset",
+  "type": "object",
+  "required": ["query_id", "query_de", "reference"],
+  "properties": {
+    "query_id": { "type": "string" },
+    "query_de": { "type": "string" },
+    "metadata": {
+      "type": "object",
+      "description": "Optional per-query metadata (e.g., condition, ICD-10, tags)."
+    },
+    "reference": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "description": "e.g., de_s3_guideline_pdf:NVL_T2D_2023_vX" },
+        "answer_de": { "type": "string" },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "page": { "type": "integer" },
+              "snippet": { "type": "string" },
+              "guideline_id": { "type": "string" }
+            },
+            "required": []
+          }
+        }
+      }
+    },
+    "system_answers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "answer": { "type": "string" },
+          "lang": { "type": "string" },
+          "citations": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "timestamp": { "type": "string" }
+        },
+        "required": ["answer"]
+      }
+    },
+    "evaluation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "model_id": { "type": "string" },
+          "label": { "type": "string", "enum": ["German", "English", "Hallucination"] },
+          "rationale": { "type": "string" },
+          "judge": { "type": "string", "description": "auto/manual" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+        },
+        "required": ["model_id", "label"]
+      }
+    }
+  }
+}
+
